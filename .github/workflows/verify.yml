@@ -1,0 +1,13 @@
+name: Проверка Windows
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - shell: pwsh
+        run: |
+          Install-Module PSScriptAnalyzer -Force -Scope CurrentUser
+          Invoke-ScriptAnalyzer -Path src -Recurse -Severity Error
+          ./tests/Test-Static.ps1
+          ./tests/Test-Preview.ps1

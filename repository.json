@@ -1,0 +1,12 @@
+{
+  "repository": "power-plan-switcher",
+  "title": "Power Plan Switcher",
+  "description": "Предпросмотр и переключение планов электропитания Windows с локальным журналом.",
+  "topics": [
+    "windows",
+    "powershell",
+    "powercfg",
+    "productivity",
+    "automation"
+  ]
+}
